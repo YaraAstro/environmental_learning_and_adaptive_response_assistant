@@ -1,0 +1,36 @@
+# Python/tooling
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Local secrets and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local runtime data and diagnostics
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+data/
+logs/
+model-cache/
+knowledge-vault/
+diagnostics/
+
+# Frontend and OS artifacts
+node_modules/
+.DS_Store
+Thumbs.db
