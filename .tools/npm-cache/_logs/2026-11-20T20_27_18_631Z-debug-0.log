@@ -1,0 +1,604 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.3
+2 info using node@v22.20.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\.npmrc
+5 silly config load:file:C:\Users\ASUS\.npmrc
+6 silly config load:file:C:\Users\ASUS\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--offline" "--ignore-scripts" "--no-audit" "--no-fund" "--cache" "../.tools/npm-cache"
+9 verbose logfile logs-max:10 dir:D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\.tools\npm-cache\_logs\2026-11-20T20_27_18_631Z-
+10 verbose logfile D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\.tools\npm-cache\_logs\2026-11-20T20_27_18_631Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 http fetch GET https://registry.npmjs.org/npm attempt 1 failed with ENOTFOUND
+14 silly idealTree buildDeps
+15 silly fetch manifest react@19.2.7
+16 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/react 64ms (cache stale)
+18 silly packumentCache full:https://registry.npmjs.org/react set size:7136554 disposed:false
+19 silly fetch manifest react-dom@19.2.7
+20 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/react-dom 49ms (cache stale)
+22 silly packumentCache full:https://registry.npmjs.org/react-dom set size:9645549 disposed:false
+23 silly fetch manifest lucide-react@0.468.0
+24 silly packumentCache full:https://registry.npmjs.org/lucide-react cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/lucide-react 42ms (cache stale)
+26 silly packumentCache full:https://registry.npmjs.org/lucide-react set size:2463892 disposed:false
+27 silly fetch manifest @types/react@^19.2.0
+28 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/@types%2freact 22ms (cache stale)
+30 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:2642195 disposed:false
+31 silly fetch manifest @types/react-dom@^19.2.0
+32 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/@types%2freact-dom 15ms (cache stale)
+34 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom set size:444906 disposed:false
+35 silly fetch manifest typescript@5.9.3
+36 silly packumentCache full:https://registry.npmjs.org/typescript cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/typescript 65ms (cache stale)
+38 silly packumentCache full:https://registry.npmjs.org/typescript set size:15941437 disposed:false
+39 silly fetch manifest vite@7.3.1
+40 silly packumentCache full:https://registry.npmjs.org/vite cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/vite 148ms (cache stale)
+42 silly packumentCache full:https://registry.npmjs.org/vite set size:39041559 disposed:false
+43 silly fetch manifest @types/node@^20.19.0 || >=22.12.0
+44 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 45ms (cache stale)
+46 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:11183996 disposed:false
+47 silly fetch manifest jiti@>=1.21.0
+48 silly packumentCache full:https://registry.npmjs.org/jiti cache-miss
+49 silly fetch manifest less@^4.0.0
+50 silly packumentCache full:https://registry.npmjs.org/less cache-miss
+51 silly fetch manifest lightningcss@^1.21.0
+52 silly packumentCache full:https://registry.npmjs.org/lightningcss cache-miss
+53 silly fetch manifest sass@^1.70.0
+54 silly packumentCache full:https://registry.npmjs.org/sass cache-miss
+55 silly fetch manifest sass-embedded@^1.70.0
+56 silly packumentCache full:https://registry.npmjs.org/sass-embedded cache-miss
+57 silly fetch manifest stylus@>=0.54.8
+58 silly packumentCache full:https://registry.npmjs.org/stylus cache-miss
+59 silly fetch manifest sugarss@^5.0.0
+60 silly packumentCache full:https://registry.npmjs.org/sugarss cache-miss
+61 silly fetch manifest terser@^5.16.0
+62 silly packumentCache full:https://registry.npmjs.org/terser cache-miss
+63 silly fetch manifest tsx@^4.8.1
+64 silly packumentCache full:https://registry.npmjs.org/tsx cache-miss
+65 silly fetch manifest yaml@^2.4.2
+66 silly packumentCache full:https://registry.npmjs.org/yaml cache-miss
+67 silly placeDep ROOT @types/react@19.3.0 OK for: elara-ui@0.1.0 want: ^19.2.0
+68 silly placeDep ROOT @types/react-dom@19.3.0 OK for: elara-ui@0.1.0 want: ^19.2.0
+69 silly placeDep ROOT lucide-react@0.468.0 OK for: elara-ui@0.1.0 want: 0.468.0
+70 silly placeDep ROOT react@19.2.7 OK for: lucide-react@0.468.0 want: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0-rc
+71 silly placeDep ROOT react-dom@19.2.7 OK for: elara-ui@0.1.0 want: 19.2.7
+72 silly placeDep ROOT typescript@5.9.3 OK for: elara-ui@0.1.0 want: 5.9.3
+73 silly placeDep ROOT vite@7.3.1 OK for: elara-ui@0.1.0 want: 7.3.1
+74 silly fetch manifest csstype@^3.2.2
+75 silly packumentCache full:https://registry.npmjs.org/csstype cache-miss
+76 silly fetch manifest scheduler@^0.27.0
+77 silly packumentCache full:https://registry.npmjs.org/scheduler cache-miss
+78 silly fetch manifest fdir@^6.5.0
+79 silly packumentCache full:https://registry.npmjs.org/fdir cache-miss
+80 silly fetch manifest rollup@^4.43.0
+81 silly packumentCache full:https://registry.npmjs.org/rollup cache-miss
+82 silly fetch manifest esbuild@^0.27.0
+83 silly packumentCache full:https://registry.npmjs.org/esbuild cache-miss
+84 silly fetch manifest postcss@^8.5.6
+85 silly packumentCache full:https://registry.npmjs.org/postcss cache-miss
+86 silly fetch manifest picomatch@^4.0.3
+87 silly packumentCache full:https://registry.npmjs.org/picomatch cache-miss
+88 silly fetch manifest tinyglobby@^0.2.15
+89 silly packumentCache full:https://registry.npmjs.org/tinyglobby cache-miss
+90 silly fetch manifest fsevents@~2.3.3
+91 silly packumentCache full:https://registry.npmjs.org/fsevents cache-miss
+92 http fetch GET 200 https://registry.npmjs.org/csstype 41ms (cache stale)
+93 silly packumentCache full:https://registry.npmjs.org/csstype set size:274189 disposed:false
+94 http fetch GET 200 https://registry.npmjs.org/picomatch 46ms (cache stale)
+95 silly packumentCache full:https://registry.npmjs.org/picomatch set size:134451 disposed:false
+96 http fetch GET 200 https://registry.npmjs.org/scheduler 70ms (cache stale)
+97 silly packumentCache full:https://registry.npmjs.org/scheduler set size:5883036 disposed:false
+98 http fetch GET 200 https://registry.npmjs.org/esbuild 181ms (cache stale)
+99 silly packumentCache full:https://registry.npmjs.org/esbuild set size:1264676 disposed:false
+100 http fetch GET 200 https://registry.npmjs.org/fdir 208ms (cache stale)
+101 silly packumentCache full:https://registry.npmjs.org/fdir set size:136182 disposed:false
+102 http fetch GET 200 https://registry.npmjs.org/rollup 233ms (cache stale)
+103 silly packumentCache full:https://registry.npmjs.org/rollup set size:6691809 disposed:false
+104 http fetch GET 200 https://registry.npmjs.org/tinyglobby 340ms (cache stale)
+105 silly packumentCache full:https://registry.npmjs.org/tinyglobby set size:54291 disposed:false
+106 http fetch GET 200 https://registry.npmjs.org/fsevents 342ms (cache stale)
+107 silly packumentCache full:https://registry.npmjs.org/fsevents set size:182472 disposed:false
+108 http fetch GET 200 https://registry.npmjs.org/postcss 353ms (cache stale)
+109 silly packumentCache full:https://registry.npmjs.org/postcss set size:783354 disposed:false
+110 silly placeDep ROOT csstype@3.2.3 OK for: @types/react@19.3.0 want: ^3.2.2
+111 silly placeDep ROOT scheduler@0.27.0 OK for: react-dom@19.2.7 want: ^0.27.0
+112 silly placeDep ROOT esbuild@0.27.7 OK for: vite@7.3.1 want: ^0.27.0
+113 silly placeDep ROOT fdir@6.5.0 OK for: vite@7.3.1 want: ^6.5.0
+114 silly placeDep ROOT fsevents@2.3.3 OK for: vite@7.3.1 want: ~2.3.3
+115 silly placeDep ROOT picomatch@4.0.7 OK for: vite@7.3.1 want: ^4.0.3
+116 silly placeDep ROOT postcss@8.5.33 OK for: vite@7.3.1 want: ^8.5.6
+117 silly placeDep ROOT rollup@4.68.2 OK for: vite@7.3.1 want: ^4.43.0
+118 silly placeDep ROOT tinyglobby@0.2.17 OK for: vite@7.3.1 want: ^0.2.15
+119 silly fetch manifest @esbuild/aix-ppc64@0.27.7
+120 silly packumentCache full:https://registry.npmjs.org/@esbuild%2faix-ppc64 cache-miss
+121 silly fetch manifest @esbuild/linux-arm@0.27.7
+122 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-arm cache-miss
+123 silly fetch manifest @esbuild/linux-x64@0.27.7
+124 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-x64 cache-miss
+125 silly fetch manifest @esbuild/sunos-x64@0.27.7
+126 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fsunos-x64 cache-miss
+127 silly fetch manifest @esbuild/win32-x64@0.27.7
+128 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fwin32-x64 cache-miss
+129 silly fetch manifest @esbuild/darwin-x64@0.27.7
+130 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fdarwin-x64 cache-miss
+131 silly fetch manifest @esbuild/linux-ia32@0.27.7
+132 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-ia32 cache-miss
+133 silly fetch manifest @esbuild/netbsd-x64@0.27.7
+134 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fnetbsd-x64 cache-miss
+135 silly fetch manifest @esbuild/win32-ia32@0.27.7
+136 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fwin32-ia32 cache-miss
+137 silly fetch manifest @esbuild/android-arm@0.27.7
+138 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fandroid-arm cache-miss
+139 silly fetch manifest @esbuild/android-x64@0.27.7
+140 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fandroid-x64 cache-miss
+141 silly fetch manifest @esbuild/freebsd-x64@0.27.7
+142 silly packumentCache full:https://registry.npmjs.org/@esbuild%2ffreebsd-x64 cache-miss
+143 silly fetch manifest @esbuild/linux-arm64@0.27.7
+144 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-arm64 cache-miss
+145 silly fetch manifest @esbuild/linux-ppc64@0.27.7
+146 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-ppc64 cache-miss
+147 silly fetch manifest @esbuild/linux-s390x@0.27.7
+148 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-s390x cache-miss
+149 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-arm 63ms (cache stale)
+150 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-arm set size:198596 disposed:false
+151 silly fetch manifest @esbuild/openbsd-x64@0.27.7
+152 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fopenbsd-x64 cache-miss
+153 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fsunos-x64 67ms (cache stale)
+154 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fsunos-x64 set size:199187 disposed:false
+155 silly fetch manifest @esbuild/win32-arm64@0.27.7
+156 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fwin32-arm64 cache-miss
+157 http fetch GET 200 https://registry.npmjs.org/@esbuild%2faix-ppc64 72ms (cache stale)
+158 silly packumentCache full:https://registry.npmjs.org/@esbuild%2faix-ppc64 set size:67797 disposed:false
+159 silly fetch manifest @esbuild/darwin-arm64@0.27.7
+160 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fdarwin-arm64 cache-miss
+161 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-ia32 72ms (cache stale)
+162 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-ia32 set size:199625 disposed:false
+163 silly fetch manifest @esbuild/netbsd-arm64@0.27.7
+164 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fnetbsd-arm64 cache-miss
+165 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-x64 80ms (cache stale)
+166 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-x64 set size:198942 disposed:false
+167 silly fetch manifest @esbuild/android-arm64@0.27.7
+168 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fandroid-arm64 cache-miss
+169 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fnetbsd-x64 82ms (cache stale)
+170 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fnetbsd-x64 set size:197314 disposed:false
+171 silly fetch manifest @esbuild/freebsd-arm64@0.27.7
+172 silly packumentCache full:https://registry.npmjs.org/@esbuild%2ffreebsd-arm64 cache-miss
+173 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fdarwin-x64 88ms (cache stale)
+174 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fdarwin-x64 set size:199670 disposed:false
+175 silly fetch manifest @esbuild/linux-loong64@0.27.7
+176 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-loong64 cache-miss
+177 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fwin32-x64 92ms (cache stale)
+178 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fwin32-x64 set size:197540 disposed:false
+179 silly fetch manifest @esbuild/linux-riscv64@0.27.7
+180 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-riscv64 cache-miss
+181 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fandroid-x64 94ms (cache stale)
+182 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fandroid-x64 set size:199017 disposed:false
+183 silly fetch manifest @esbuild/openbsd-arm64@0.27.7
+184 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fopenbsd-arm64 cache-miss
+185 http fetch GET 200 https://registry.npmjs.org/@esbuild%2ffreebsd-x64 99ms (cache stale)
+186 silly packumentCache full:https://registry.npmjs.org/@esbuild%2ffreebsd-x64 set size:200565 disposed:false
+187 silly fetch manifest @esbuild/linux-mips64el@0.27.7
+188 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-mips64el cache-miss
+189 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fandroid-arm 104ms (cache stale)
+190 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fandroid-arm set size:225217 disposed:false
+191 silly fetch manifest @esbuild/openharmony-arm64@0.27.7
+192 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fopenharmony-arm64 cache-miss
+193 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-ppc64 107ms (cache stale)
+194 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-ppc64 set size:202845 disposed:false
+195 silly fetch manifest nanoid@^3.3.20
+196 silly packumentCache full:https://registry.npmjs.org/nanoid cache-miss
+197 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-s390x 110ms (cache stale)
+198 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-s390x set size:202310 disposed:false
+199 silly fetch manifest picocolors@^1.1.1
+200 silly packumentCache full:https://registry.npmjs.org/picocolors cache-miss
+201 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fwin32-ia32 116ms (cache stale)
+202 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fwin32-ia32 set size:199854 disposed:false
+203 silly fetch manifest source-map-js@^1.2.2
+204 silly packumentCache full:https://registry.npmjs.org/source-map-js cache-miss
+205 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-arm64 119ms (cache stale)
+206 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-arm64 set size:200773 disposed:false
+207 silly fetch manifest @types/estree@^1.0.10
+208 silly packumentCache full:https://registry.npmjs.org/@types%2festree cache-miss
+209 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fdarwin-arm64 93ms (cache stale)
+210 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fdarwin-arm64 set size:201471 disposed:false
+211 silly fetch manifest @rollup/rollup-darwin-x64@4.68.2
+212 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-darwin-x64 cache-miss
+213 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fnetbsd-arm64 93ms (cache stale)
+214 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fnetbsd-arm64 set size:44308 disposed:false
+215 silly fetch manifest @rollup/rollup-android-x64@4.68.2
+216 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-android-x64 cache-miss
+217 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fopenbsd-x64 108ms (cache stale)
+218 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fopenbsd-x64 set size:200576 disposed:false
+219 silly fetch manifest @rollup/rollup-freebsd-x64@4.68.2
+220 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-freebsd-x64 cache-miss
+221 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fwin32-arm64 116ms (cache stale)
+222 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fwin32-arm64 set size:201005 disposed:false
+223 silly fetch manifest @rollup/rollup-openbsd-x64@4.68.2
+224 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-openbsd-x64 cache-miss
+225 silly fetch manifest @rollup/rollup-darwin-arm64@4.68.2
+226 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-darwin-arm64 cache-miss
+227 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fandroid-arm64 111ms (cache stale)
+228 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fandroid-arm64 set size:204216 disposed:false
+229 silly fetch manifest @rollup/rollup-android-arm64@4.68.2
+230 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-android-arm64 cache-miss
+231 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-loong64 105ms (cache stale)
+232 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-loong64 set size:255749 disposed:false
+233 silly fetch manifest @rollup/rollup-freebsd-arm64@4.68.2
+234 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-freebsd-arm64 cache-miss
+235 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-mips64el 97ms (cache stale)
+236 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-mips64el set size:204633 disposed:false
+237 silly fetch manifest @rollup/rollup-linux-x64-gnu@4.68.2
+238 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-x64-gnu cache-miss
+239 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fopenbsd-arm64 104ms (cache stale)
+240 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fopenbsd-arm64 set size:49642 disposed:false
+241 silly fetch manifest @rollup/rollup-win32-x64-gnu@4.68.2
+242 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-win32-x64-gnu cache-miss
+243 http fetch GET 200 https://registry.npmjs.org/@esbuild%2ffreebsd-arm64 120ms (cache stale)
+244 silly packumentCache full:https://registry.npmjs.org/@esbuild%2ffreebsd-arm64 set size:202383 disposed:false
+245 silly fetch manifest @rollup/rollup-linux-x64-musl@4.68.2
+246 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-x64-musl cache-miss
+247 http fetch GET 200 https://registry.npmjs.org/source-map-js 90ms (cache stale)
+248 silly packumentCache full:https://registry.npmjs.org/source-map-js set size:66688 disposed:false
+249 silly fetch manifest @rollup/rollup-win32-x64-msvc@4.68.2
+250 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-win32-x64-msvc cache-miss
+251 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-riscv64 119ms (cache stale)
+252 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-riscv64 set size:202512 disposed:false
+253 silly fetch manifest @rollup/rollup-linux-arm64-gnu@4.68.2
+254 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-arm64-gnu cache-miss
+255 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fopenharmony-arm64 109ms (cache stale)
+256 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fopenharmony-arm64 set size:33054 disposed:false
+257 silly fetch manifest @rollup/rollup-linux-ppc64-gnu@4.68.2
+258 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-ppc64-gnu cache-miss
+259 http fetch GET 200 https://registry.npmjs.org/nanoid 107ms (cache stale)
+260 silly packumentCache full:https://registry.npmjs.org/nanoid set size:352791 disposed:false
+261 silly fetch manifest @rollup/rollup-linux-s390x-gnu@4.68.2
+262 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-s390x-gnu cache-miss
+263 http fetch GET 200 https://registry.npmjs.org/picocolors 113ms (cache stale)
+264 silly packumentCache full:https://registry.npmjs.org/picocolors set size:16648 disposed:false
+265 silly fetch manifest @rollup/rollup-win32-ia32-msvc@4.68.2
+266 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-win32-ia32-msvc cache-miss
+267 http fetch GET 200 https://registry.npmjs.org/@types%2festree 106ms (cache stale)
+268 silly packumentCache full:https://registry.npmjs.org/@types%2festree set size:77794 disposed:false
+269 silly fetch manifest @rollup/rollup-android-arm-eabi@4.68.2
+270 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-android-arm-eabi cache-miss
+271 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-darwin-x64 102ms (cache stale)
+272 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-darwin-x64 set size:336611 disposed:false
+273 silly fetch manifest @rollup/rollup-linux-arm64-musl@4.68.2
+274 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-arm64-musl cache-miss
+275 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-freebsd-x64 103ms (cache stale)
+276 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-freebsd-x64 set size:189223 disposed:false
+277 silly fetch manifest @rollup/rollup-linux-ppc64-musl@4.68.2
+278 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-ppc64-musl cache-miss
+279 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-darwin-arm64 94ms (cache stale)
+280 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-darwin-arm64 set size:341440 disposed:false
+281 silly fetch manifest @rollup/rollup-win32-arm64-msvc@4.68.2
+282 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-win32-arm64-msvc cache-miss
+283 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-freebsd-arm64 93ms (cache stale)
+284 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-freebsd-arm64 set size:191163 disposed:false
+285 silly fetch manifest @rollup/rollup-linux-loong64-gnu@4.68.2
+286 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-loong64-gnu cache-miss
+287 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-linux-x64-gnu 96ms (cache stale)
+288 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-x64-gnu set size:343765 disposed:false
+289 silly fetch manifest @rollup/rollup-linux-riscv64-gnu@4.68.2
+290 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-riscv64-gnu cache-miss
+291 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-android-arm64 114ms (cache stale)
+292 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-android-arm64 set size:342960 disposed:false
+293 silly fetch manifest @rollup/rollup-openharmony-arm64@4.68.2
+294 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-openharmony-arm64 cache-miss
+295 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-linux-arm64-gnu 110ms (cache stale)
+296 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-arm64-gnu set size:348657 disposed:false
+297 silly fetch manifest @rollup/rollup-linux-loong64-musl@4.68.2
+298 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-loong64-musl cache-miss
+299 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-openbsd-x64 143ms (cache stale)
+300 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-openbsd-x64 set size:33968 disposed:false
+301 silly fetch manifest @rollup/rollup-linux-riscv64-musl@4.68.2
+302 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-riscv64-musl cache-miss
+303 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-win32-x64-gnu 128ms (cache stale)
+304 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-win32-x64-gnu set size:64595 disposed:false
+305 silly fetch manifest @rollup/rollup-linux-arm-gnueabihf@4.68.2
+306 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-arm-gnueabihf cache-miss
+307 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-linux-x64-musl 127ms (cache stale)
+308 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-x64-musl set size:343127 disposed:false
+309 silly fetch manifest @rollup/rollup-linux-arm-musleabihf@4.68.2
+310 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-arm-musleabihf cache-miss
+311 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-linux-ppc64-gnu 124ms (cache stale)
+312 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-ppc64-gnu set size:93339 disposed:false
+313 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-win32-x64-msvc 133ms (cache stale)
+314 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-win32-x64-msvc set size:341524 disposed:false
+315 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-linux-s390x-gnu 126ms (cache stale)
+316 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-s390x-gnu set size:248507 disposed:false
+317 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-win32-ia32-msvc 128ms (cache stale)
+318 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-win32-ia32-msvc set size:344890 disposed:false
+319 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-android-arm-eabi 131ms (cache stale)
+320 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-android-arm-eabi set size:346401 disposed:false
+321 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-win32-arm64-msvc 101ms (cache stale)
+322 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-win32-arm64-msvc set size:346391 disposed:false
+323 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-linux-ppc64-musl 117ms (cache stale)
+324 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-ppc64-musl set size:34879 disposed:false
+325 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-openharmony-arm64 86ms (cache stale)
+326 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-openharmony-arm64 set size:74005 disposed:false
+327 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-linux-arm64-musl 128ms (cache stale)
+328 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-arm64-musl set size:304059 disposed:false
+329 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-linux-loong64-musl 79ms (cache stale)
+330 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-loong64-musl set size:35170 disposed:false
+331 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-linux-loong64-gnu 115ms (cache stale)
+332 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-loong64-gnu set size:73153 disposed:false
+333 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-linux-riscv64-musl 82ms (cache stale)
+334 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-riscv64-musl set size:120836 disposed:false
+335 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-linux-riscv64-gnu 113ms (cache stale)
+336 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-riscv64-gnu set size:274840 disposed:false
+337 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-linux-arm-musleabihf 92ms (cache stale)
+338 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-arm-musleabihf set size:246397 disposed:false
+339 http fetch GET 200 https://registry.npmjs.org/@rollup%2frollup-linux-arm-gnueabihf 104ms (cache stale)
+340 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-arm-gnueabihf set size:352208 disposed:false
+341 silly placeDep ROOT @esbuild/aix-ppc64@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+342 silly placeDep ROOT @esbuild/android-arm@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+343 silly placeDep ROOT @esbuild/android-arm64@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+344 silly placeDep ROOT @esbuild/android-x64@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+345 silly placeDep ROOT @esbuild/darwin-arm64@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+346 silly placeDep ROOT @esbuild/darwin-x64@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+347 silly placeDep ROOT @esbuild/freebsd-arm64@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+348 silly placeDep ROOT @esbuild/freebsd-x64@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+349 silly placeDep ROOT @esbuild/linux-arm@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+350 silly placeDep ROOT @esbuild/linux-arm64@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+351 silly placeDep ROOT @esbuild/linux-ia32@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+352 silly placeDep ROOT @esbuild/linux-loong64@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+353 silly placeDep ROOT @esbuild/linux-mips64el@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+354 silly placeDep ROOT @esbuild/linux-ppc64@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+355 silly placeDep ROOT @esbuild/linux-riscv64@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+356 silly placeDep ROOT @esbuild/linux-s390x@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+357 silly placeDep ROOT @esbuild/linux-x64@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+358 silly placeDep ROOT @esbuild/netbsd-arm64@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+359 silly placeDep ROOT @esbuild/netbsd-x64@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+360 silly placeDep ROOT @esbuild/openbsd-arm64@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+361 silly placeDep ROOT @esbuild/openbsd-x64@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+362 silly placeDep ROOT @esbuild/openharmony-arm64@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+363 silly placeDep ROOT @esbuild/sunos-x64@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+364 silly placeDep ROOT @esbuild/win32-arm64@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+365 silly placeDep ROOT @esbuild/win32-ia32@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+366 silly placeDep ROOT @esbuild/win32-x64@0.27.7 OK for: esbuild@0.27.7 want: 0.27.7
+367 silly placeDep ROOT nanoid@3.3.20 OK for: postcss@8.5.33 want: ^3.3.20
+368 silly placeDep ROOT picocolors@1.1.1 OK for: postcss@8.5.33 want: ^1.1.1
+369 silly placeDep ROOT source-map-js@1.2.2 OK for: postcss@8.5.33 want: ^1.2.2
+370 silly fetch manifest @rollup/rollup-darwin-x64@4.68.2
+371 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-darwin-x64 cache-hit
+372 silly fetch manifest @rollup/rollup-android-x64@4.68.2
+373 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-android-x64 cache-miss
+374 silly fetch manifest @rollup/rollup-freebsd-x64@4.68.2
+375 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-freebsd-x64 cache-hit
+376 silly fetch manifest @rollup/rollup-openbsd-x64@4.68.2
+377 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-openbsd-x64 cache-hit
+378 silly fetch manifest @rollup/rollup-darwin-arm64@4.68.2
+379 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-darwin-arm64 cache-hit
+380 silly fetch manifest @rollup/rollup-android-arm64@4.68.2
+381 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-android-arm64 cache-hit
+382 silly fetch manifest @rollup/rollup-freebsd-arm64@4.68.2
+383 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-freebsd-arm64 cache-hit
+384 silly fetch manifest @rollup/rollup-linux-x64-gnu@4.68.2
+385 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-x64-gnu cache-hit
+386 silly fetch manifest @rollup/rollup-win32-x64-gnu@4.68.2
+387 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-win32-x64-gnu cache-hit
+388 silly fetch manifest @rollup/rollup-linux-x64-musl@4.68.2
+389 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-x64-musl cache-hit
+390 silly fetch manifest @rollup/rollup-win32-x64-msvc@4.68.2
+391 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-win32-x64-msvc cache-hit
+392 silly fetch manifest @rollup/rollup-linux-arm64-gnu@4.68.2
+393 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-arm64-gnu cache-hit
+394 silly fetch manifest @rollup/rollup-linux-ppc64-gnu@4.68.2
+395 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-ppc64-gnu cache-hit
+396 silly fetch manifest @rollup/rollup-linux-s390x-gnu@4.68.2
+397 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-s390x-gnu cache-hit
+398 silly fetch manifest @rollup/rollup-win32-ia32-msvc@4.68.2
+399 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-win32-ia32-msvc cache-hit
+400 silly fetch manifest @rollup/rollup-android-arm-eabi@4.68.2
+401 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-android-arm-eabi cache-hit
+402 silly fetch manifest @rollup/rollup-linux-arm64-musl@4.68.2
+403 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-arm64-musl cache-hit
+404 silly fetch manifest @rollup/rollup-linux-ppc64-musl@4.68.2
+405 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-ppc64-musl cache-hit
+406 silly fetch manifest @rollup/rollup-win32-arm64-msvc@4.68.2
+407 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-win32-arm64-msvc cache-hit
+408 silly fetch manifest @rollup/rollup-linux-loong64-gnu@4.68.2
+409 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-loong64-gnu cache-hit
+410 silly fetch manifest @rollup/rollup-linux-riscv64-gnu@4.68.2
+411 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-riscv64-gnu cache-hit
+412 silly fetch manifest @rollup/rollup-openharmony-arm64@4.68.2
+413 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-openharmony-arm64 cache-hit
+414 silly fetch manifest @rollup/rollup-linux-loong64-musl@4.68.2
+415 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-loong64-musl cache-hit
+416 silly fetch manifest @rollup/rollup-linux-riscv64-musl@4.68.2
+417 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-riscv64-musl cache-hit
+418 silly fetch manifest @rollup/rollup-linux-arm-gnueabihf@4.68.2
+419 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-arm-gnueabihf cache-hit
+420 silly fetch manifest @rollup/rollup-linux-arm-musleabihf@4.68.2
+421 silly packumentCache full:https://registry.npmjs.org/@rollup%2frollup-linux-arm-musleabihf cache-hit
+422 silly placeDep node_modules/rollup @rollup/rollup-android-arm-eabi@ OK for: rollup@4.68.2 want: 4.68.2
+423 silly placeDep node_modules/rollup @rollup/rollup-android-arm64@ OK for: rollup@4.68.2 want: 4.68.2
+424 silly placeDep node_modules/rollup @rollup/rollup-android-x64@ OK for: rollup@4.68.2 want: 4.68.2
+425 silly placeDep node_modules/rollup @rollup/rollup-darwin-arm64@ OK for: rollup@4.68.2 want: 4.68.2
+426 silly placeDep node_modules/rollup @rollup/rollup-darwin-x64@ OK for: rollup@4.68.2 want: 4.68.2
+427 silly placeDep node_modules/rollup @rollup/rollup-freebsd-arm64@ OK for: rollup@4.68.2 want: 4.68.2
+428 silly placeDep node_modules/rollup @rollup/rollup-freebsd-x64@ OK for: rollup@4.68.2 want: 4.68.2
+429 silly placeDep node_modules/rollup @rollup/rollup-linux-arm-gnueabihf@ OK for: rollup@4.68.2 want: 4.68.2
+430 silly placeDep node_modules/rollup @rollup/rollup-linux-arm-musleabihf@ OK for: rollup@4.68.2 want: 4.68.2
+431 silly placeDep node_modules/rollup @rollup/rollup-linux-arm64-gnu@ OK for: rollup@4.68.2 want: 4.68.2
+432 silly placeDep node_modules/rollup @rollup/rollup-linux-arm64-musl@ OK for: rollup@4.68.2 want: 4.68.2
+433 silly placeDep node_modules/rollup @rollup/rollup-linux-loong64-gnu@ OK for: rollup@4.68.2 want: 4.68.2
+434 silly placeDep node_modules/rollup @rollup/rollup-linux-loong64-musl@ OK for: rollup@4.68.2 want: 4.68.2
+435 silly placeDep node_modules/rollup @rollup/rollup-linux-ppc64-gnu@ OK for: rollup@4.68.2 want: 4.68.2
+436 silly placeDep node_modules/rollup @rollup/rollup-linux-ppc64-musl@ OK for: rollup@4.68.2 want: 4.68.2
+437 silly placeDep node_modules/rollup @rollup/rollup-linux-riscv64-gnu@ OK for: rollup@4.68.2 want: 4.68.2
+438 silly placeDep node_modules/rollup @rollup/rollup-linux-riscv64-musl@ OK for: rollup@4.68.2 want: 4.68.2
+439 silly placeDep node_modules/rollup @rollup/rollup-linux-s390x-gnu@ OK for: rollup@4.68.2 want: 4.68.2
+440 silly placeDep node_modules/rollup @rollup/rollup-linux-x64-gnu@ OK for: rollup@4.68.2 want: 4.68.2
+441 silly placeDep node_modules/rollup @rollup/rollup-linux-x64-musl@ OK for: rollup@4.68.2 want: 4.68.2
+442 silly placeDep node_modules/rollup @rollup/rollup-openbsd-x64@ OK for: rollup@4.68.2 want: 4.68.2
+443 silly placeDep node_modules/rollup @rollup/rollup-openharmony-arm64@ OK for: rollup@4.68.2 want: 4.68.2
+444 silly placeDep node_modules/rollup @rollup/rollup-win32-arm64-msvc@ OK for: rollup@4.68.2 want: 4.68.2
+445 silly placeDep node_modules/rollup @rollup/rollup-win32-ia32-msvc@ OK for: rollup@4.68.2 want: 4.68.2
+446 silly placeDep node_modules/rollup @rollup/rollup-win32-x64-gnu@ OK for: rollup@4.68.2 want: 4.68.2
+447 silly placeDep node_modules/rollup @rollup/rollup-win32-x64-msvc@ OK for: rollup@4.68.2 want: 4.68.2
+448 silly placeDep ROOT @types/estree@1.0.10 OK for: rollup@4.68.2 want: ^1.0.10
+449 silly reify moves {}
+450 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\win32-ia32
+451 silly reify mark deleted [
+451 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\win32-ia32'
+451 silly reify ]
+452 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\win32-arm64
+453 silly reify mark deleted [
+453 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\win32-arm64'
+453 silly reify ]
+454 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\sunos-x64
+455 silly reify mark deleted [
+455 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\sunos-x64'
+455 silly reify ]
+456 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\openharmony-arm64
+457 silly reify mark deleted [
+457 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\openharmony-arm64'
+457 silly reify ]
+458 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\openbsd-x64
+459 silly reify mark deleted [
+459 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\openbsd-x64'
+459 silly reify ]
+460 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\openbsd-arm64
+461 silly reify mark deleted [
+461 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\openbsd-arm64'
+461 silly reify ]
+462 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\netbsd-x64
+463 silly reify mark deleted [
+463 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\netbsd-x64'
+463 silly reify ]
+464 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\netbsd-arm64
+465 silly reify mark deleted [
+465 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\netbsd-arm64'
+465 silly reify ]
+466 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\linux-x64
+467 silly reify mark deleted [
+467 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\linux-x64'
+467 silly reify ]
+468 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\linux-s390x
+469 silly reify mark deleted [
+469 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\linux-s390x'
+469 silly reify ]
+470 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\linux-riscv64
+471 silly reify mark deleted [
+471 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\linux-riscv64'
+471 silly reify ]
+472 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\linux-ppc64
+473 silly reify mark deleted [
+473 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\linux-ppc64'
+473 silly reify ]
+474 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\linux-mips64el
+475 silly reify mark deleted [
+475 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\linux-mips64el'
+475 silly reify ]
+476 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\linux-loong64
+477 silly reify mark deleted [
+477 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\linux-loong64'
+477 silly reify ]
+478 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\linux-ia32
+479 silly reify mark deleted [
+479 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\linux-ia32'
+479 silly reify ]
+480 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\linux-arm64
+481 silly reify mark deleted [
+481 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\linux-arm64'
+481 silly reify ]
+482 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\linux-arm
+483 silly reify mark deleted [
+483 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\linux-arm'
+483 silly reify ]
+484 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\freebsd-x64
+485 silly reify mark deleted [
+485 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\freebsd-x64'
+485 silly reify ]
+486 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\freebsd-arm64
+487 silly reify mark deleted [
+487 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\freebsd-arm64'
+487 silly reify ]
+488 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\darwin-x64
+489 silly reify mark deleted [
+489 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\darwin-x64'
+489 silly reify ]
+490 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\darwin-arm64
+491 silly reify mark deleted [
+491 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\darwin-arm64'
+491 silly reify ]
+492 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\android-x64
+493 silly reify mark deleted [
+493 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\android-x64'
+493 silly reify ]
+494 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\android-arm64
+495 silly reify mark deleted [
+495 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\android-arm64'
+495 silly reify ]
+496 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\android-arm
+497 silly reify mark deleted [
+497 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\android-arm'
+497 silly reify ]
+498 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\@esbuild\aix-ppc64
+499 silly reify mark deleted [
+499 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\@esbuild\\aix-ppc64'
+499 silly reify ]
+500 verbose reify failed optional dependency D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\fsevents
+501 silly reify mark deleted [
+501 silly reify   'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\fsevents'
+501 silly reify ]
+502 http cache @types/estree@https://registry.npmjs.org/@types/estree/-/estree-1.0.10.tgz 0ms (cache hit)
+503 http cache source-map-js@https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.2.tgz 0ms (cache hit)
+504 http cache @esbuild/win32-x64@https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.27.7.tgz 0ms (cache hit)
+505 http cache nanoid@https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz 0ms (cache hit)
+506 http cache picocolors@https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz 0ms (cache hit)
+507 http cache tinyglobby@https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz 0ms (cache hit)
+508 http cache postcss@https://registry.npmjs.org/postcss/-/postcss-8.5.33.tgz 1ms (cache hit)
+509 http cache rollup@https://registry.npmjs.org/rollup/-/rollup-4.68.2.tgz 0ms (cache hit)
+510 http cache fdir@https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz 0ms (cache hit)
+511 http cache picomatch@https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz 0ms (cache hit)
+512 http cache esbuild@https://registry.npmjs.org/esbuild/-/esbuild-0.27.7.tgz 0ms (cache hit)
+513 http cache scheduler@https://registry.npmjs.org/scheduler/-/scheduler-0.27.0.tgz 0ms (cache hit)
+514 http cache csstype@https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz 0ms (cache hit)
+515 http cache vite@https://registry.npmjs.org/vite/-/vite-7.3.1.tgz 0ms (cache hit)
+516 http cache typescript@https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz 0ms (cache hit)
+517 http cache @types/react-dom@https://registry.npmjs.org/@types/react-dom/-/react-dom-19.3.0.tgz 0ms (cache hit)
+518 http cache react-dom@https://registry.npmjs.org/react-dom/-/react-dom-19.2.7.tgz 0ms (cache hit)
+519 http cache react@https://registry.npmjs.org/react/-/react-19.2.7.tgz 0ms (cache hit)
+520 http cache lucide-react@https://registry.npmjs.org/lucide-react/-/lucide-react-0.468.0.tgz 0ms (cache hit)
+521 http cache @types/react@https://registry.npmjs.org/@types/react/-/react-19.3.0.tgz 0ms (cache hit)
+522 silly tarball no local data for postcss@https://registry.npmjs.org/postcss/-/postcss-8.5.33.tgz. Extracting by manifest.
+523 silly tarball no local data for rollup@https://registry.npmjs.org/rollup/-/rollup-4.68.2.tgz. Extracting by manifest.
+524 http fetch GET https://registry.npmjs.org/npm attempt 2 failed with ENOTFOUND
+525 warn cleanup Failed to remove some directories [
+525 warn cleanup   [
+525 warn cleanup     '\\\\?\\D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\lucide-react',
+525 warn cleanup     [Error: EPERM: operation not permitted, rmdir 'D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend\node_modules\lucide-react\dist\esm\icons'] {
+525 warn cleanup       errno: -4048,
+525 warn cleanup       code: 'EPERM',
+525 warn cleanup       syscall: 'rmdir',
+525 warn cleanup       path: 'D:\\Devs\\elara\\environmental_learning_and_adaptive_response_assistant\\frontend\\node_modules\\lucide-react\\dist\\esm\\icons'
+525 warn cleanup     }
+525 warn cleanup   ]
+525 warn cleanup ]
+526 verbose stack Error: request to https://registry.npmjs.org/rollup/-/rollup-4.68.2.tgz failed: cache mode is 'only-if-cached' but no cached response is available.
+526 verbose stack     at cacheFetch (C:\Program Files\nodejs\node_modules\npm\node_modules\make-fetch-happen\lib\cache\index.js:12:13)
+526 verbose stack     at async fetch (C:\Program Files\nodejs\node_modules\npm\node_modules\make-fetch-happen\lib\fetch.js:98:7)
+527 error code ENOTCACHED
+528 error request to https://registry.npmjs.org/rollup/-/rollup-4.68.2.tgz failed: cache mode is 'only-if-cached' but no cached response is available.
+529 silly unfinished npm timer reify 1795206442012
+530 silly unfinished npm timer reify:unpack 1795206444964
+531 silly unfinished npm timer reifyNode:node_modules/rollup 1795206444965
+532 silly unfinished npm timer reifyNode:node_modules/postcss 1795206444965
+533 verbose cwd D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\frontend
+534 verbose os Windows_NT 10.0.26300
+535 verbose node v22.20.0
+536 verbose npm  v10.9.3
+537 verbose exit 1
+538 verbose code 1
+539 error A complete log of this run can be found in: D:\Devs\elara\environmental_learning_and_adaptive_response_assistant\.tools\npm-cache\_logs\2026-11-20T20_27_18_631Z-debug-0.log
